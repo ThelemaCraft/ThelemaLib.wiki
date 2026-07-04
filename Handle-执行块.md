@@ -19,9 +19,7 @@
   // 从输入列表，输出列表选择属于thelemalib:any_armor的盔甲物品，若有多个盔甲物品，随机选一个
   "range": "both",
   "input": { "type": "tag", "tag": "thelemalib:any_armor" }
-}
-```json
-```json
+},
 {
   // 创建 2颗钻石，作为输入
   "input_new_item": { "id": "minecraft:diamond", "count": 2 }
