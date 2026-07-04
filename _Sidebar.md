@@ -1,2 +1,2 @@
-- [[ThelmaLib]]
+- [[ThelemaLib]]
   - [[Recipe]]
