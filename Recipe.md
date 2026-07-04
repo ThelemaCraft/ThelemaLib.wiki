@@ -1,4 +1,4 @@
-# Recipe 系统
+# T系列 Recipe
 
 `thelemalib` 在原版配方的基础上，新增了一系列带有 `t_` 前缀的配方类型，包括：
 
