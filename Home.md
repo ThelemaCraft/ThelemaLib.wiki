@@ -46,21 +46,3 @@ ThelemaLib 是一个为 NeoForge 模组开发提供工具库的模组，包含�
 | 模块 | 说明 |
 |------|------|
 | [ToolTip 工具提示](tooltip) | 链式多行文本构建器，支持条件分支与样式 |
-
----
-
-## 快速开始
-
-```groovy
-// build.gradle
-repositories {
-    maven {
-        name = "ThelemaLib Maven"
-        url = "https://your-maven-url"
-    }
-}
-
-dependencies {
-    implementation "com.thelema:thelemalib:1.0.0"
-}
-```
