@@ -25,8 +25,13 @@
   ],
   "result": { "id": "minecraft:stick" }, // 物品模板，不写时使用 thelemalib:no_template
   "handle": [
-    // 上下文初始化：输入列表inputs(含全部的输入物品)，输出列表outputs(0号位为物品模板)，当前选中物品current(指向物品模板)
+    // 上下文初始化：
+    // 输入列表inputs(含全部的输入物品)
+    // 输出列表outputs(0号位为物品模板)
+    // 当前选中物品current(初始选中物品模板)
     { "type": "modify_count", "op": "+", "value": 1 }  // 当前选中物品的数量+1，即 stick 数量变为2
   ]
 }
 ```
+
+result为空，默认使用使用 thelemalib:no_template
