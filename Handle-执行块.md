@@ -24,7 +24,7 @@
   // 创建 2颗钻石，作为输入
   "input_new_item": { "id": "minecraft:diamond", "count": 2 }
 }
-```json
+```
 
 ---
 
