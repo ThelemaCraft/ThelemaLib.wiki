@@ -13,3 +13,9 @@
 | `input_new_item` | object | 否 | - | 直接创建新物品作为执行项的输入 |
 
 **优先级**：`input_new_item` > `input` > `ctx.current`(初始化时默认输入模板)
+
+
+{
+  "range": "both",
+  "input": { "type": "tag", "tag": "thelemalib:any_armor" }
+}
