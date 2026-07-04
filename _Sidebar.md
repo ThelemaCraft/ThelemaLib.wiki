@@ -1,2 +1,1 @@
-- [[ThelemaLib]]
-  - [[Recipe]]
+- [[Recipe]]
