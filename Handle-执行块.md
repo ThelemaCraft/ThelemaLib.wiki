@@ -26,8 +26,9 @@
 }
 ```json
 
+---
+
 ```markdown
-## 操作列表
 
 ### 指针与输出控制
 
@@ -38,13 +39,6 @@
 | `set_result` | 将当前执行对象设为最终输出（**必须调用才生效**） |
 | `add_result` | 将当前执行对象插入输出列表指定位置 |
 | `copy_to_add_result` | 将选中物品的**副本**插入输出列表指定位置 |
-
-```json
-{ "type": "set_current" }
-{ "type": "set_result" }
-{ "type": "add_result", "pos": "head" }
-```
-- `pos`: `"head"` / `"tail"` / 数字索引
 
 
 ### 分支控制
@@ -156,12 +150,4 @@
 { "type": "tag", "tag": "minecraft:planks" }
 { "type": "custom_data", "key": "level", "op": "=", "value": 5 }
 { "type": "random", "chance": 0.5 }
-```
-
-
-## 注意事项
-
-- `set_result` **必须调用**才能输出修改后的物品
-- `branch_sync` 会自动设置 `ctx.current`，无需再调用 `set_current`
-- 若不提供 `handle`，配方行为与原版一致
 ```
